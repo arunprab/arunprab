@@ -41,6 +41,20 @@ I lead engineering teams and build products across networking, cloud, telecom, a
 - AWS Certified Cloud Practitioner
 - AWS Cloud Quest: Cloud Practitioner
 
+## 📖 Free eBook
+
+<a href="https://github.com/arunprab/system-design-in-modern-era">
+  <img src="https://raw.githubusercontent.com/arunprab/system-design-in-modern-era/main/assets/cover.png" alt="System Design in Modern Era, First Edition" width="180" align="left" hspace="16">
+</a>
+
+**[System Design in Modern Era](https://github.com/arunprab/system-design-in-modern-era)** (First Edition)
+
+A free eBook, shared for knowledge-sharing purposes. It covers 100 core system design concepts in 15 parts, from DNS and load balancers to consensus, sharding and zero trust. Every chapter pairs a diagram with an overview, a real-world analogy and six key points.
+
+[Read it on GitHub →](https://github.com/arunprab/system-design-in-modern-era)
+
+<br clear="left">
+
 ## 🚀 What I'm building lately
 
 Side projects on AI agents, developer tooling, and self-publishing:
